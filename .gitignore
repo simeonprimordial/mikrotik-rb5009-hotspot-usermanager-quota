@@ -1,0 +1,13 @@
+# Router backups, User Manager databases and packages
+*.backup
+*.umb
+*.npk
+
+# Private copies of exported or edited configuration
+office-backup-*
+*.rsc.local
+private/
+
+# Operating system files
+.DS_Store
+Thumbs.db
